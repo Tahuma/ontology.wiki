@@ -1,0 +1,1 @@
+A proem is a homiletic opening literary unit. Beginning with a remote source, leading to the opening verse of the biblical reading.
